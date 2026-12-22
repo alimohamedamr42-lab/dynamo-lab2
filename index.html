@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محاكاة الدينامو ثلاثية الأبعاد</title>
+    <script src="https://tailwindcss.com"></script>
+    <script src="https://unpkg.com"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh",
+          "react-dom/client": "https://esm.sh",
+          "lucide-react": "https://esm.sh"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-slate-950 m-0 p-0 overflow-hidden">
+    <div id="root"></div>
+    <script type="text/babel" data-type="module">
+      import React from 'react';
+      import { createRoot } from 'react-dom/client';
+      import App from './App.jsx';
+
+      const root = createRoot(document.getElementById('root'));
+      root.render(<App />);
+    </script>
+  </body>
+</html>
